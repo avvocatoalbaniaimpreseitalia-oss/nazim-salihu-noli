@@ -1,0 +1,1007 @@
+<!DOCTYPE html>
+<html lang="sq" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NAZIM SALIHU – NOLI | Gazetar, Moderator, Producent</title>
+    <meta name="description" content="Portofoli zyrtar bilingu i Nazim Salihu – Noli. Mbi 40 vjet përvojë në art, media, televizion dhe promovimin e kulturës shqiptare mes Kosovës dhe SHBA-së.">
+
+    <!-- Google Fonts: Playfair Display (Serif) & Inter (Sans-serif) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        obsidian: '#0b0d12',
+                        slatecard: '#131720',
+                        slatehover: '#1a202c',
+                        gold: '#d4af37',
+                        goldlight: '#e8cc6b',
+                        golddark: '#a8871d',
+                        offwhite: '#f4f4f6',
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom Editorial Styles -->
+    <style>
+        body {
+            background-color: #0b0d12;
+            color: #f4f4f6;
+            font-family: 'Inter', system-ui, sans-serif;
+            overflow-x: hidden;
+        }
+        .hero-glow {
+            background: radial-gradient(circle at 75% 25%, rgba(212, 175, 55, 0.14) 0%, rgba(11, 13, 18, 0) 60%);
+        }
+        .glass-nav {
+            background: rgba(11, 13, 18, 0.88);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+        }
+        .text-gold-gradient {
+            background: linear-gradient(135deg, #f3df93 0%, #d4af37 50%, #a8871d 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .gold-border {
+            border: 1px solid rgba(212, 175, 55, 0.22);
+        }
+        .gold-border-hover:hover {
+            border-color: rgba(212, 175, 55, 0.65);
+            box-shadow: 0 12px 32px -12px rgba(212, 175, 55, 0.2);
+        }
+        .reveal {
+            opacity: 0;
+            transform: translateY(22px);
+            transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .timeline-line::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 19px;
+            width: 2px;
+            background: linear-gradient(to bottom, rgba(212, 175, 55, 0.75), rgba(212, 175, 55, 0.1));
+        }
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #0b0d12; }
+        ::-webkit-scrollbar-thumb { background: #2a3140; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #d4af37; }
+    </style>
+</head>
+<body class="antialiased selection:bg-gold selection:text-obsidian">
+
+    <!-- STICKY GLASSMORPHISM HEADER -->
+    <header id="navbar" class="fixed top-0 left-0 right-0 z-50 glass-nav transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20 gap-3">
+                <!-- Brand Logo -->
+                <a href="#ballina" class="flex items-center gap-3 group shrink-0">
+                    <div class="w-10 h-10 rounded-full border border-gold/70 flex items-center justify-center bg-slatecard group-hover:bg-gold transition-colors duration-300">
+                        <span class="font-serif font-bold text-gold group-hover:text-obsidian text-lg">N</span>
+                    </div>
+                    <div class="leading-tight hidden sm:block">
+                        <span class="font-serif font-bold tracking-wider text-offwhite text-base block">NAZIM SALIHU</span>
+                        <span class="text-[10px] tracking-[0.25em] text-gold uppercase font-semibold">NOLI • Media &amp; Art</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden xl:flex items-center gap-4 text-[11px] font-semibold tracking-wider uppercase text-gray-300">
+                    <a href="#ballina" class="hover:text-gold transition-colors" data-i18n="nav_home">Ballina</a>
+                    <a href="#biografia" class="hover:text-gold transition-colors" data-i18n="nav_bio">Biografia</a>
+                    <a href="#noli-tv" class="hover:text-gold transition-colors" data-i18n="nav_tv">Noli TV</a>
+                    <a href="#intervistat" class="hover:text-gold transition-colors" data-i18n="nav_interviews">Intervistat</a>
+                    <a href="#arti-kultura" class="hover:text-gold transition-colors" data-i18n="nav_art">Arti &amp; Kultura</a>
+                    <a href="#hollywood" class="hover:text-gold transition-colors" data-i18n="nav_hollywood">Hollywood</a>
+                    <a href="#pan-vatra" class="hover:text-gold transition-colors" data-i18n="nav_panvatra">Pan Vatra</a>
+                    <a href="#galeria" class="hover:text-gold transition-colors" data-i18n="nav_gallery">Galeria</a>
+                    <a href="#kontakt" class="hover:text-gold transition-colors" data-i18n="nav_contact">Kontakt</a>
+                </nav>
+
+                <!-- Prominent Bilingual Toggle [ SQ ] [ EN ] + Mobile Hamburger -->
+                <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+                    <div class="inline-flex items-center p-1 rounded-full bg-slatecard border border-gold/60 shadow-md" role="group" aria-label="Language switcher">
+                        <button type="button" id="btn-sq" onclick="setLanguage('sq')" class="px-3 py-1 rounded-full text-xs font-bold tracking-wider transition-all duration-200 bg-gold text-obsidian">
+                            SQ
+                        </button>
+                        <button type="button" id="btn-en" onclick="setLanguage('en')" class="px-3 py-1 rounded-full text-xs font-bold tracking-wider transition-all duration-200 text-gray-200 hover:text-gold">
+                            EN
+                        </button>
+                    </div>
+
+                    <button id="menu-toggle" aria-label="Menu" class="xl:hidden p-2 rounded-lg text-gray-200 hover:text-gold hover:bg-slatecard focus:outline-none">
+                        <svg id="icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                        <svg id="icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobile-menu" class="hidden xl:hidden bg-obsidian/95 border-t border-gold/20 px-4 pt-3 pb-6 space-y-1">
+            <a href="#ballina" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-gray-200 hover:text-gold hover:bg-slatecard" data-i18n="nav_home">Ballina</a>
+            <a href="#biografia" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-gray-200 hover:text-gold hover:bg-slatecard" data-i18n="nav_bio">Biografia</a>
+            <a href="#noli-tv" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-gray-200 hover:text-gold hover:bg-slatecard" data-i18n="nav_tv">Noli TV</a>
+            <a href="#intervistat" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-gray-200 hover:text-gold hover:bg-slatecard" data-i18n="nav_interviews">Intervistat</a>
+            <a href="#arti-kultura" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-gray-200 hover:text-gold hover:bg-slatecard" data-i18n="nav_art">Arti &amp; Kultura</a>
+            <a href="#hollywood" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-gray-200 hover:text-gold hover:bg-slatecard" data-i18n="nav_hollywood">Hollywood</a>
+            <a href="#pan-vatra" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-gray-200 hover:text-gold hover:bg-slatecard" data-i18n="nav_panvatra">Pan Vatra</a>
+            <a href="#galeria" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-gray-200 hover:text-gold hover:bg-slatecard" data-i18n="nav_gallery">Galeria</a>
+            <a href="#kontakt" class="mobile-link block mt-2 px-3 py-2.5 rounded-full text-center text-sm font-semibold bg-gold text-obsidian hover:bg-goldlight" data-i18n="nav_contact">Kontakt</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- 1. BALLINA (HERO) -->
+        <section id="ballina" class="relative pt-28 pb-16 lg:pt-36 lg:pb-24 hero-glow overflow-hidden">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                    <div class="lg:col-span-7 space-y-6">
+                        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-slatecard gold-border text-gold text-xs uppercase tracking-[0.2em] font-medium">
+                            <span class="w-2 h-2 rounded-full bg-gold animate-pulse"></span>
+                            <span data-i18n="hero_eyebrow">Art, Media, Kulturë &amp; Sukses Shqiptar</span>
+                        </div>
+
+                        <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-tight">
+                            NAZIM SALIHU – <span class="text-gold-gradient">NOLI</span>
+                        </h1>
+
+                        <p class="text-base sm:text-lg font-medium text-goldlight tracking-wide" data-i18n="hero_roles">
+                            Gazetar | Moderator | Producent | Promovues i Kulturës Shqiptare
+                        </p>
+
+                        <p class="text-gray-300 text-base sm:text-lg leading-relaxed max-w-2xl" data-i18n="hero_desc">
+                            Mbi 40 vjet përvojë në art, media dhe krijimtari. Një rrugëtim i ndërtuar mes Kosovës dhe Amerikës, me misionin për të promovuar artistët, intelektualët, traditën dhe sukseset shqiptare në mbarë botën.
+                        </p>
+
+                        <p class="font-serif italic text-gray-400 text-base border-l-2 border-gold pl-4" data-i18n="hero_quote">
+                            “Një jetë mes artit, medias dhe pasionit për suksesin shqiptar.”
+                        </p>
+
+                        <div class="flex flex-wrap gap-4 pt-2">
+                            <a href="#biografia" class="px-7 py-3.5 rounded-full bg-gold text-obsidian font-semibold text-sm uppercase tracking-wider hover:bg-goldlight transition-all shadow-lg shadow-gold/20" data-i18n="hero_cta_bio">
+                                Zbulo Biografinë
+                            </a>
+                            <a href="#kontakt" class="px-7 py-3.5 rounded-full bg-slatecard text-offwhite gold-border font-semibold text-sm uppercase tracking-wider hover:border-gold hover:text-gold transition-all" data-i18n="hero_cta_contact">
+                                Kontakto
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Portrait Frame -->
+                    <div class="lg:col-span-5 flex justify-center lg:justify-end">
+                        <div class="relative w-full max-w-sm">
+                            <div class="absolute -inset-3 rounded-2xl border border-gold/30 translate-x-2 translate-y-2 pointer-events-none"></div>
+                            <div class="relative rounded-2xl overflow-hidden bg-slatecard gold-border shadow-2xl aspect-[4/5]">
+                                <!-- Replace 'foto-noli.jpg' with Noli's personal photo -->
+                                <img
+                                    src="foto-noli.jpg"
+                                    alt="Nazim Salihu – Noli"
+                                    onerror="this.onerror=null; this.src='https://placehold.co/640x800/131720/d4af37?text=Nazim+Salihu%0A(NOLI)';"
+                                    class="w-full h-full object-cover object-top"
+                                >
+                                <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-obsidian via-obsidian/70 to-transparent p-5">
+                                    <p class="font-serif text-lg font-semibold text-offwhite">Nazim Salihu – Noli</p>
+                                    <p class="text-xs text-gold uppercase tracking-widest mt-0.5">Rocky Hill, CT • Bronx, NY</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Stats -->
+                <div class="mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                    <div class="bg-slatecard/90 rounded-2xl p-6 gold-border gold-border-hover transition-all">
+                        <p class="font-serif text-3xl font-bold text-gold">40+</p>
+                        <p class="text-sm text-gray-200 mt-1 font-medium" data-i18n="stat1_title">Vite Përvojë</p>
+                        <p class="text-xs text-gray-400 mt-1" data-i18n="stat1_sub">Mes artit, parukerisë &amp; medias</p>
+                    </div>
+                    <div class="bg-slatecard/90 rounded-2xl p-6 gold-border gold-border-hover transition-all">
+                        <p class="font-serif text-3xl font-bold text-gold">315+</p>
+                        <p class="text-sm text-gray-200 mt-1 font-medium" data-i18n="stat2_title">Emisione Televizive</p>
+                        <p class="text-xs text-gray-400 mt-1" data-i18n="stat2_sub">Intervista me personalitete shqiptare</p>
+                    </div>
+                    <div class="bg-slatecard/90 rounded-2xl p-6 gold-border gold-border-hover transition-all">
+                        <p class="font-serif text-3xl font-bold text-gold">2</p>
+                        <p class="text-sm text-gray-200 mt-1 font-medium" data-i18n="stat3_title">Platforma TV</p>
+                        <p class="text-xs text-gray-400 mt-1" data-i18n="stat3_sub">TV ALB 39 • Nimi TV 249</p>
+                    </div>
+                    <div class="bg-slatecard/90 rounded-2xl p-6 gold-border gold-border-hover transition-all">
+                        <p class="font-serif text-3xl font-bold text-gold">3</p>
+                        <p class="text-sm text-gray-200 mt-1 font-medium" data-i18n="stat4_title">Karta Zyrtare Press</p>
+                        <p class="text-xs text-gray-400 mt-1" data-i18n="stat4_sub">IAPP Press, USPA &amp; Media SHBA</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. BIOGRAFIA (FULL 40-YEAR STORY) -->
+        <section id="biografia" class="py-20 bg-slatecard/40 border-y border-white/5">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16 reveal">
+                    <span class="text-gold text-xs font-semibold uppercase tracking-[0.25em]" data-i18n="bio_eyebrow">Rrëfimi i plotë 40-vjeçar</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold mt-3" data-i18n="bio_title">Biografia</h2>
+                    <p class="text-gray-400 mt-4 max-w-2xl mx-auto" data-i18n="bio_intro">
+                        Rrëfimi i një rrugëtimi mbi 40-vjeçar, nga ëndrra e parë në Shkup deri te projektet mediatike dhe kulturore në Shtetet e Bashkuara të Amerikës.
+                    </p>
+                </div>
+
+                <div class="relative timeline-line space-y-10 pl-12 sm:pl-14">
+                    <!-- Chapter 1 -->
+                    <article class="relative bg-slatecard rounded-2xl p-6 sm:p-8 gold-border gold-border-hover transition-all reveal">
+                        <span class="absolute -left-[39px] sm:-left-[47px] top-8 w-5 h-5 rounded-full bg-obsidian border-2 border-gold"></span>
+                        <span class="text-xs font-semibold text-gold uppercase tracking-widest" data-i18n="bio1_date">Vitet ’70 • Shkup</span>
+                        <h3 class="font-serif text-2xl font-bold mt-1 mb-3" data-i18n="bio1_title">Një ëndërr që nisi në fëmijëri</h3>
+                        <p class="text-gray-300 leading-relaxed mb-3" data-i18n="bio1_p1">
+                            Rrugëtimi im artistik dhe profesional nisi që në vitet ’70, në Shkup, kur si fëmijë dhe më pas si nxënës, ëndërroja dy botë që më tërhiqnin veçanërisht: artin e flokëve dhe botën e mikrofonit e të televizionit.
+                        </p>
+                        <p class="text-gray-300 leading-relaxed mb-3" data-i18n="bio1_p2">
+                            Edhe pse dëshira e familjes ishte që unë të ndiqja rrugën e mjekësisë, pasioni për artin dhe krijimtarinë nuk u shua asnjëherë. Kështu, fillova shkollimin në drejtimin e mjekësisë, ndërsa paralelisht kultivova interesimin për parukerinë, një profesion që me kalimin e viteve do të shndërrohej në një nga shtyllat kryesore të jetës sime profesionale.
+                        </p>
+                        <p class="text-gray-300 leading-relaxed" data-i18n="bio1_p3">
+                            Gjatë kësaj periudhe pata mundësinë të bashkëpunoja me emra të njohur të fushës së parukerisë dhe të merrja pjesë në seminare profesionale në vende të ndryshme të Evropës.
+                        </p>
+                    </article>
+
+                    <!-- Chapter 2 -->
+                    <article class="relative bg-slatecard rounded-2xl p-6 sm:p-8 gold-border gold-border-hover transition-all reveal">
+                        <span class="absolute -left-[39px] sm:-left-[47px] top-8 w-5 h-5 rounded-full bg-obsidian border-2 border-gold"></span>
+                        <span class="text-xs font-semibold text-gold uppercase tracking-widest" data-i18n="bio2_date">1986 – 1999 • Garat Evropiane</span>
+                        <h3 class="font-serif text-2xl font-bold mt-1 mb-3" data-i18n="bio2_title">Sukseset e para në artin e parukerisë</h3>
+                        <p class="text-gray-300 leading-relaxed mb-3" data-i18n="bio2_p1">
+                            Pasioni, puna dhe përkushtimi më hapën dyert drejt garave profesionale evropiane. Gjatë viteve 1991–1993 mora pjesë në konkurse të ndryshme të parukerisë, ku në vitin 1992 arrita të fitoj vendin e dytë në një garë evropiane.
+                        </p>
+                        <p class="text-gray-300 leading-relaxed" data-i18n="bio2_p2">
+                            Nga viti 1986 e deri në prag të luftës në Kosovë, zhvillova aktivitetin tim profesional në këtë fushë. Për rreth 18 vjet drejtova me sukses “Noli Salon”, duke krijuar një emër të njohur në industrinë e bukurisë dhe parukerisë. Megjithatë, brenda meje vazhdonte të jetonte një ëndërr tjetër: mikrofoni, kamera dhe bota e medias.
+                        </p>
+                    </article>
+
+                    <!-- Chapter 3 -->
+                    <article class="relative bg-slatecard rounded-2xl p-6 sm:p-8 gold-border gold-border-hover transition-all reveal">
+                        <span class="absolute -left-[39px] sm:-left-[47px] top-8 w-5 h-5 rounded-full bg-obsidian border-2 border-gold"></span>
+                        <span class="text-xs font-semibold text-gold uppercase tracking-widest" data-i18n="bio3_date">Kosovë • 1999</span>
+                        <h3 class="font-serif text-2xl font-bold mt-1 mb-3" data-i18n="bio3_title">Nga kamera e parë drejt botës së medias</h3>
+                        <p class="text-gray-300 leading-relaxed mb-3" data-i18n="bio3_p1">
+                            Dëshira për të dokumentuar, krijuar dhe komunikuar më shtyu të bleja kamerën time të parë Panasonic, me kaseta të vogla regjistrimi. Në një kohë të vështirë për Kosovën, nën okupimin serb, fillova të regjistroja momente, ngjarje dhe materiale të ndryshme.
+                        </p>
+                        <p class="text-gray-300 leading-relaxed" data-i18n="bio3_p2">
+                            Lufta e vitit 1999 ndryshoi gjithçka. Bashkë me familjen u detyrova të nisja një kapitull të ri të jetës në Shtetet e Bashkuara të Amerikës.
+                        </p>
+                    </article>
+
+                    <!-- Chapter 4 -->
+                    <article class="relative bg-slatecard rounded-2xl p-6 sm:p-8 gold-border gold-border-hover transition-all reveal">
+                        <span class="absolute -left-[39px] sm:-left-[47px] top-8 w-5 h-5 rounded-full bg-obsidian border-2 border-gold"></span>
+                        <span class="text-xs font-semibold text-gold uppercase tracking-widest" data-i18n="bio4_date">Saint Paul, Minnesota • Connecticut</span>
+                        <h3 class="font-serif text-2xl font-bold mt-1 mb-3" data-i18n="bio4_title">Amerika – një fillim i ri dhe mundësi të reja</h3>
+                        <p class="text-gray-300 leading-relaxed mb-3" data-i18n="bio4_p1">
+                            Për tetë vjet jetova në Saint Paul, Minnesota, ku vazhdova punën si parukier dhe njëkohësisht ushtrova profesionin e përkthyesit në ndërtesën e Kapitolit të Shtetit të Minnesotës – State Capitol Building.
+                        </p>
+                        <p class="text-gray-300 leading-relaxed" data-i18n="bio4_p2">
+                            Më pas u vendosa në Connecticut, pranë Nju Jorkut, ku fillova të realizoja gjithnjë e më shumë nga synimet e mia në fushën e biznesit dhe medias.
+                        </p>
+                    </article>
+
+                    <!-- Chapter 5 -->
+                    <article class="relative bg-slatecard rounded-2xl p-6 sm:p-8 gold-border gold-border-hover transition-all reveal">
+                        <span class="absolute -left-[39px] sm:-left-[47px] top-8 w-5 h-5 rounded-full bg-obsidian border-2 border-gold"></span>
+                        <span class="text-xs font-semibold text-gold uppercase tracking-widest" data-i18n="bio5_date">2012 • Rocky Hill, Connecticut</span>
+                        <h3 class="font-serif text-2xl font-bold mt-1 mb-3" data-i18n="bio5_title">Hyrja në botën televizive amerikane</h3>
+                        <p class="text-gray-300 leading-relaxed mb-3" data-i18n="bio5_p1">
+                            Në Rocky Hill, Connecticut, hapa biznesin tim pranë televizionit të njohur amerikan Channel 3 – Eyewitness News. Ky pozicion më krijoi mundësi të veçanta për të njohur nga afër industrinë televizive dhe për të ndërtuar marrëdhënie profesionale me gazetarë e producentë.
+                        </p>
+                        <p class="text-gray-300 leading-relaxed" data-i18n="bio5_p2">
+                            Në vitin 2012 fillova angazhimin tim në televizion në përgatitjen dhe koordinimin e të ftuarve për studio. Më pas, për 18 muaj drejtova një radio online me emisionin “Me pjesëtarët e artit dhe sukseset e shqiptarëve në glob” dhe fillova transmetimet e drejtpërdrejta përmes Skype Broadcast, duke realizuar mbi 315 emisione televizive.
+                        </p>
+                    </article>
+
+                    <!-- Chapter 6: Education -->
+                    <article class="relative bg-slatecard rounded-2xl p-6 sm:p-8 gold-border gold-border-hover transition-all reveal">
+                        <span class="absolute -left-[39px] sm:-left-[47px] top-8 w-5 h-5 rounded-full bg-obsidian border-2 border-gold"></span>
+                        <span class="text-xs font-semibold text-gold uppercase tracking-widest" data-i18n="edu_eyebrow">Arsimi &amp; Specializimi</span>
+                        <h3 class="font-serif text-2xl font-bold mt-1 mb-4" data-i18n="edu_title">Formimi arsimor</h3>
+                        <ul class="space-y-3 text-gray-300">
+                            <li class="flex items-start gap-3"><span class="text-gold mt-1">✦</span><span data-i18n="edu_1">Shkolla fillore – Shkup, Maqedoni.</span></li>
+                            <li class="flex items-start gap-3"><span class="text-gold mt-1">✦</span><span data-i18n="edu_2">Shkolla e mesme e mjekësisë – Shkup, Maqedoni.</span></li>
+                            <li class="flex items-start gap-3"><span class="text-gold mt-1">✦</span><span data-i18n="edu_3">Studime në Art University of Minnesota, SHBA.</span></li>
+                            <li class="flex items-start gap-3"><span class="text-gold mt-1">✦</span><span data-i18n="edu_4">Specializim në Special Effects Make-Up Artist, Beverly Hills, California, 2012.</span></li>
+                        </ul>
+                    </article>
+
+                    <!-- Chapter 7: Vision -->
+                    <article class="relative bg-gradient-to-br from-slatecard to-obsidian rounded-2xl p-6 sm:p-8 border border-gold/40 reveal">
+                        <span class="absolute -left-[39px] sm:-left-[47px] top-8 w-5 h-5 rounded-full bg-gold"></span>
+                        <span class="text-xs font-semibold text-gold uppercase tracking-widest" data-i18n="vision_eyebrow">Misioni</span>
+                        <h3 class="font-serif text-2xl font-bold mt-1 mb-3" data-i18n="vision_title">Vizioni im – të promovoj vlerat shqiptare pa kufij</h3>
+                        <p class="text-gray-300 leading-relaxed mb-3" data-i18n="vision_p1">
+                            Besoj se suksesi nuk matet vetëm me atë që arrijmë për veten tonë, por edhe me mundësinë që u japim të tjerëve për t'u dëgjuar, për t'u vlerësuar dhe për t'u njohur.
+                        </p>
+                        <p class="font-serif italic text-goldlight text-lg" data-i18n="vision_quote">
+                            “Ëndrra ime për mikrofonin nuk u shua kurrë. Ajo u rrit, mori formë dhe u shndërrua në një mision mediatik e kulturor.”
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. NOLI TV -->
+        <section id="noli-tv" class="py-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="bg-gradient-to-br from-slatecard via-slatecard to-[#1c1810] rounded-3xl p-8 sm:p-12 lg:p-14 gold-border shadow-2xl reveal">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                        <div class="lg:col-span-7 space-y-6">
+                            <span class="inline-flex items-center gap-2 text-gold text-xs uppercase tracking-[0.25em] font-semibold">
+                                <span class="w-2.5 h-2.5 rounded-full bg-red-500 animate-pulse"></span>
+                                <span data-i18n="tv_eyebrow">Platforma Televizive</span>
+                            </span>
+                            <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold" data-i18n="tv_title">
+                                NOLI TV – Zëri i Kulturës dhe Suksesit Shqiptar
+                            </h2>
+                            <p class="text-gray-300 leading-relaxed text-base sm:text-lg" data-i18n="tv_p1">
+                                NOLI TV lindi nga dëshira për të krijuar një hapësirë të dedikuar kulturës, artit, traditës dhe promovimit të shqiptarëve të suksesshëm në mbarë botën.
+                            </p>
+                            <p class="text-gray-400 leading-relaxed" data-i18n="tv_p2">
+                                Së bashku me emisionet në Rocky Hill Community TV, NOLI TV sjell intervista ekskluzive, emisione, biseda kulturore dhe histori frymëzuese nga komuniteti ynë.
+                            </p>
+                        </div>
+
+                        <div class="lg:col-span-5 space-y-4">
+                            <div class="bg-obsidian/80 rounded-2xl p-6 gold-border flex items-center justify-between">
+                                <div>
+                                    <p class="text-xs text-gray-400 uppercase tracking-widest" data-i18n="tv_broadcast_lbl">Transmetim Zyrtar</p>
+                                    <p class="font-serif text-2xl font-bold text-offwhite mt-1">TV ALB</p>
+                                </div>
+                                <span class="px-4 py-2 rounded-full bg-gold/15 border border-gold/50 text-gold font-bold text-sm tracking-wider" data-i18n="tv_ch_39">KANALI 39</span>
+                            </div>
+                            <div class="bg-obsidian/80 rounded-2xl p-6 gold-border flex items-center justify-between">
+                                <div>
+                                    <p class="text-xs text-gray-400 uppercase tracking-widest" data-i18n="tv_broadcast_lbl">Transmetim Zyrtar</p>
+                                    <p class="font-serif text-2xl font-bold text-offwhite mt-1">Nimi TV</p>
+                                </div>
+                                <span class="px-4 py-2 rounded-full bg-gold/15 border border-gold/50 text-gold font-bold text-sm tracking-wider" data-i18n="tv_ch_249">KANALI 249</span>
+                            </div>
+                            <div class="bg-obsidian/60 rounded-2xl p-5 border border-white/10 text-center">
+                                <p class="text-xs text-gray-300" data-i18n="tv_rhctv">Gjithashtu në Rocky Hill Community TV • Connecticut, SHBA</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. INTERVISTAT (315+ SHOWS) -->
+        <section id="intervistat" class="py-20 bg-slatecard/40 border-y border-white/5">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-8 mb-12 reveal">
+                    <div>
+                        <span class="text-gold text-xs font-semibold uppercase tracking-[0.25em]" data-i18n="int_eyebrow">Arkivi Mediatik</span>
+                        <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold mt-3" data-i18n="int_title">Intervistat &amp; Emisionet</h2>
+                        <p class="text-gray-400 mt-4 max-w-2xl" data-i18n="int_intro">
+                            Nga 18 muaj radio online me emisionin “Me pjesëtarët e artit dhe sukseset e shqiptarëve në glob”, deri te transmetimet e drejtpërdrejta përmes Skype Broadcast.
+                        </p>
+                    </div>
+                    <div class="bg-slatecard rounded-2xl px-8 py-5 gold-border text-center shrink-0">
+                        <p class="font-serif text-4xl font-bold text-gold">315+</p>
+                        <p class="text-xs uppercase tracking-widest text-gray-300 mt-1" data-i18n="int_badge">Emisione të Realizuara</p>
+                    </div>
+                </div>
+
+                <!-- Filter Buttons -->
+                <div class="flex flex-wrap gap-3 mb-10 reveal" id="interview-filters">
+                    <button data-filter="all" class="filter-btn px-5 py-2 rounded-full text-xs uppercase tracking-wider font-semibold bg-gold text-obsidian transition-all" data-i18n="flt_all">Të gjitha</button>
+                    <button data-filter="artists" class="filter-btn px-5 py-2 rounded-full text-xs uppercase tracking-wider font-semibold bg-slatecard text-gray-300 gold-border hover:text-gold transition-all" data-i18n="flt_artists">Artistë &amp; Këngëtarë</button>
+                    <button data-filter="writers" class="filter-btn px-5 py-2 rounded-full text-xs uppercase tracking-wider font-semibold bg-slatecard text-gray-300 gold-border hover:text-gold transition-all" data-i18n="flt_writers">Shkrimtarë &amp; Intelektualë</button>
+                    <button data-filter="diaspora" class="filter-btn px-5 py-2 rounded-full text-xs uppercase tracking-wider font-semibold bg-slatecard text-gray-300 gold-border hover:text-gold transition-all" data-i18n="flt_diaspora">Liderë të Diasporës</button>
+                    <button data-filter="journalists" class="filter-btn px-5 py-2 rounded-full text-xs uppercase tracking-wider font-semibold bg-slatecard text-gray-300 gold-border hover:text-gold transition-all" data-i18n="flt_journalists">Gazetarë</button>
+                </div>
+
+                <!-- Interview Cards -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6" id="interviews-grid">
+                    <div class="interview-card bg-slatecard rounded-2xl p-6 gold-border gold-border-hover transition-all" data-category="artists">
+                        <span class="text-[11px] uppercase tracking-widest text-gold font-semibold" data-i18n="ic1_tag">Artistë • Noli TV</span>
+                        <h3 class="font-serif text-xl font-bold mt-2 mb-2" data-i18n="ic1_title">Me pjesëtarët e artit në glob</h3>
+                        <p class="text-sm text-gray-400 leading-relaxed" data-i18n="ic1_desc">Biseda me piktorë, këngëtarë dhe krijues shqiptarë që lënë gjurmë në skenat ndërkombëtare.</p>
+                    </div>
+                    <div class="interview-card bg-slatecard rounded-2xl p-6 gold-border gold-border-hover transition-all" data-category="writers">
+                        <span class="text-[11px] uppercase tracking-widest text-gold font-semibold" data-i18n="ic2_tag">Letërsi • Kulturë</span>
+                        <h3 class="font-serif text-xl font-bold mt-2 mb-2" data-i18n="ic2_title">Shkrimtarë dhe Intelektualë</h3>
+                        <p class="text-sm text-gray-400 leading-relaxed" data-i18n="ic2_desc">Promovimi i librit, gjuhës shqipe dhe mendimit intelektual me autorë e profesorë.</p>
+                    </div>
+                    <div class="interview-card bg-slatecard rounded-2xl p-6 gold-border gold-border-hover transition-all" data-category="diaspora">
+                        <span class="text-[11px] uppercase tracking-widest text-gold font-semibold" data-i18n="ic3_tag">Diaspora • SHBA</span>
+                        <h3 class="font-serif text-xl font-bold mt-2 mb-2" data-i18n="ic3_title">Historitë e suksesit shqiptar</h3>
+                        <p class="text-sm text-gray-400 leading-relaxed" data-i18n="ic3_desc">Rrëfime frymëzuese të profesionistëve dhe liderëve shqiptarë në Amerikë e Evropë.</p>
+                    </div>
+                    <div class="interview-card bg-slatecard rounded-2xl p-6 gold-border gold-border-hover transition-all" data-category="journalists">
+                        <span class="text-[11px] uppercase tracking-widest text-gold font-semibold" data-i18n="ic4_tag">Media • Live</span>
+                        <h3 class="font-serif text-xl font-bold mt-2 mb-2" data-i18n="ic4_title">Gazetarë dhe Zëra të Medias</h3>
+                        <p class="text-sm text-gray-400 leading-relaxed" data-i18n="ic4_desc">Dialogje profesionale mbi gazetarinë, informimin dhe rolin e medias në komunitet.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. ARTI DHE KULTURA & 6. HOLLYWOOD & FILM -->
+        <section class="py-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <!-- 5. Arti dhe Kultura -->
+                <div id="arti-kultura" class="bg-slatecard rounded-3xl p-8 sm:p-10 gold-border gold-border-hover transition-all reveal">
+                    <span class="text-gold text-xs font-semibold uppercase tracking-[0.25em]" data-i18n="art_eyebrow">Trashëgimia Artistike</span>
+                    <h2 class="font-serif text-3xl font-bold mt-3 mb-5" data-i18n="art_title">Arti dhe Kultura</h2>
+                    <p class="text-gray-300 leading-relaxed mb-4" data-i18n="art_p1">
+                        Rrugëtimi artistik i Nazim Salihut lidh Shkupin, Kosovën, Evropën dhe Shtetet e Bashkuara përmes kreativitetit dhe përkushtimit kulturor.
+                    </p>
+                    <ul class="space-y-3 text-gray-300 text-sm">
+                        <li class="flex items-start gap-3"><span class="text-gold mt-0.5">✦</span><span data-i18n="art_li1">Vendi i dytë në garë evropiane (1992) – gjatë garave profesionale 1991–1993.</span></li>
+                        <li class="flex items-start gap-3"><span class="text-gold mt-0.5">✦</span><span data-i18n="art_li2">18 vjet “Noli Salon” (1986–1999) – emër i njohur në industrinë e bukurisë dhe parukerisë.</span></li>
+                        <li class="flex items-start gap-3"><span class="text-gold mt-0.5">✦</span><span data-i18n="art_li3">Ura bashkëpunimi për promovimin e vlerave shqiptare në diasporë.</span></li>
+                    </ul>
+                </div>
+
+                <!-- 6. Hollywood & Film -->
+                <div id="hollywood" class="bg-slatecard rounded-3xl p-8 sm:p-10 gold-border gold-border-hover transition-all reveal">
+                    <span class="text-gold text-xs font-semibold uppercase tracking-[0.25em]" data-i18n="hol_eyebrow">Beverly Hills • 2012</span>
+                    <h2 class="font-serif text-3xl font-bold mt-3 mb-5" data-i18n="hol_title">Hollywood &amp; Film</h2>
+                    <p class="text-gray-300 leading-relaxed mb-4" data-i18n="hol_p1">
+                        Pasioni për artin dhe kinematografinë e çoi drejt Beverly Hills dhe Hollywood-it, ku në vitin 2012 përfundoi studimet në drejtimin Special Effects Make-Up Artist.
+                    </p>
+                    <p class="text-gray-300 leading-relaxed mb-5" data-i18n="hol_p2">
+                        Për disa vite punoi në produksione të ndryshme, përfshirë projekte të lidhura me TLC Reality Show, si dhe produksione të tjera kombëtare dhe ndërkombëtare.
+                    </p>
+                    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-obsidian gold-border text-xs text-goldlight">
+                        <span>🎬</span>
+                        <span data-i18n="hol_badge">Special Effects Make-Up Artist • Film &amp; TV</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. PAN VATRA -->
+        <section id="pan-vatra" class="py-12">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+                <div class="bg-gradient-to-r from-[#1a160e] via-slatecard to-slatecard rounded-3xl p-8 sm:p-12 border border-gold/40 shadow-2xl">
+                    <div class="flex flex-col md:flex-row md:items-center justify-between gap-6">
+                        <div class="space-y-4">
+                            <span class="inline-block px-3.5 py-1 rounded-full bg-gold/15 border border-gold/50 text-gold text-xs font-semibold uppercase tracking-widest" data-i18n="pv_date">
+                                29 Janar 2024 • Bronx, New York
+                            </span>
+                            <h2 class="font-serif text-3xl sm:text-4xl font-bold" data-i18n="pv_title">
+                                Këshilltar për Kulturë dhe Art në Pan Vatra
+                            </h2>
+                            <p class="text-gray-300 leading-relaxed max-w-2xl" data-i18n="pv_desc">
+                                Me ftesë të presidentit të Pan Vatrës, z. Elmi Berisha, u emërua në detyrën e Këshilltarit për Kulturë dhe Art në Pan Vatra, Bronx, New York, për të krijuar ura bashkëpunimi me artistë, autorë dhe intelektualë shqiptarë.
+                            </p>
+                        </div>
+                        <div class="w-24 h-24 rounded-full bg-obsidian border-2 border-gold flex items-center justify-center shrink-0 mx-auto md:mx-0">
+                            <span class="font-serif text-gold text-xs font-bold text-center leading-tight uppercase tracking-wider px-2">Pan<br>Vatra<br>NY</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. GALERIA & PRESS ID CARDS -->
+        <section id="galeria" class="py-20 bg-slatecard/40 border-y border-white/5 mt-8">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-14 reveal">
+                    <span class="text-gold text-xs font-semibold uppercase tracking-[0.25em]" data-i18n="gal_eyebrow">Dokumentim &amp; Akreditime</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold mt-3" data-i18n="gal_title">Galeria &amp; Press ID Cards</h2>
+                    <p class="text-gray-400 mt-4 max-w-2xl mx-auto" data-i18n="gal_intro">
+                        Fotografitë nga aktivitetet dhe 3 kartat zyrtare të shtypit. Klikoni mbi çdo imazh për ta zmadhuar.
+                    </p>
+                </div>
+
+                <!-- 3 Press ID Cards -->
+                <div class="mb-16 reveal">
+                    <h3 class="font-serif text-2xl font-bold text-gold mb-6 flex items-center gap-3">
+                        <span>🪪</span> <span data-i18n="press_title">Karta Zyrtare e Shtypit (Official Press IDs)</span>
+                    </h3>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <div class="group bg-slatecard rounded-2xl overflow-hidden gold-border gold-border-hover transition-all cursor-pointer" onclick="openLightbox('press-id-1.jpg', 'press1_cap')">
+                            <div class="aspect-[16/10] bg-obsidian overflow-hidden">
+                                <img src="press-id-1.jpg" alt="IAPP Press ID" onerror="this.onerror=null; this.src='https://placehold.co/640x400/131720/d4af37?text=PRESS+ID+1%0AIAPP+Press';" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            </div>
+                            <div class="p-4 flex items-center justify-between">
+                                <div>
+                                    <p class="font-semibold text-sm text-offwhite" data-i18n="press1_lbl">Akreditim Zyrtar IAPP Press</p>
+                                    <p class="text-xs text-gray-400">press-id-1.jpg</p>
+                                </div>
+                                <span class="text-gold text-xs uppercase tracking-wider" data-i18n="zoom_btn">Zmadho ↗</span>
+                            </div>
+                        </div>
+
+                        <div class="group bg-slatecard rounded-2xl overflow-hidden gold-border gold-border-hover transition-all cursor-pointer" onclick="openLightbox('press-id-2.jpg', 'press2_cap')">
+                            <div class="aspect-[16/10] bg-obsidian overflow-hidden">
+                                <img src="press-id-2.jpg" alt="USPA Press ID" onerror="this.onerror=null; this.src='https://placehold.co/640x400/131720/d4af37?text=PRESS+ID+2%0AUSPA+Accreditation';" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            </div>
+                            <div class="p-4 flex items-center justify-between">
+                                <div>
+                                    <p class="font-semibold text-sm text-offwhite" data-i18n="press2_lbl">Karta Zyrtare USPA Press</p>
+                                    <p class="text-xs text-gray-400">press-id-2.jpg</p>
+                                </div>
+                                <span class="text-gold text-xs uppercase tracking-wider" data-i18n="zoom_btn">Zmadho ↗</span>
+                            </div>
+                        </div>
+
+                        <div class="group bg-slatecard rounded-2xl overflow-hidden gold-border gold-border-hover transition-all cursor-pointer" onclick="openLightbox('press-id-3.jpg', 'press3_cap')">
+                            <div class="aspect-[16/10] bg-obsidian overflow-hidden">
+                                <img src="press-id-3.jpg" alt="Rocky Hill Community TV Media ID" onerror="this.onerror=null; this.src='https://placehold.co/640x400/131720/d4af37?text=PRESS+ID+3%0AMedia+Credential';" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            </div>
+                            <div class="p-4 flex items-center justify-between">
+                                <div>
+                                    <p class="font-semibold text-sm text-offwhite" data-i18n="press3_lbl">Rocky Hill TV / Media ID</p>
+                                    <p class="text-xs text-gray-400">press-id-3.jpg</p>
+                                </div>
+                                <span class="text-gold text-xs uppercase tracking-wider" data-i18n="zoom_btn">Zmadho ↗</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Event Gallery Grid -->
+                <div class="reveal">
+                    <h3 class="font-serif text-2xl font-bold text-offwhite mb-6" data-i18n="gal_sub">Momentet &amp; Aktivitetet</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                        <div class="group rounded-2xl overflow-hidden gold-border cursor-pointer aspect-square bg-obsidian" onclick="openLightbox('galeria-1.jpg', 'gal1_cap')">
+                            <img src="galeria-1.jpg" alt="Noli TV Studio" onerror="this.onerror=null; this.src='https://placehold.co/500x500/131720/e8cc6b?text=Studio+Noli+TV';" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        </div>
+                        <div class="group rounded-2xl overflow-hidden gold-border cursor-pointer aspect-square bg-obsidian" onclick="openLightbox('galeria-2.jpg', 'gal2_cap')">
+                            <img src="galeria-2.jpg" alt="Pan Vatra NY" onerror="this.onerror=null; this.src='https://placehold.co/500x500/131720/e8cc6b?text=Pan+Vatra+NY';" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        </div>
+                        <div class="group rounded-2xl overflow-hidden gold-border cursor-pointer aspect-square bg-obsidian" onclick="openLightbox('galeria-3.jpg', 'gal3_cap')">
+                            <img src="galeria-3.jpg" alt="Hollywood 2012" onerror="this.onerror=null; this.src='https://placehold.co/500x500/131720/e8cc6b?text=Hollywood+2012';" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        </div>
+                        <div class="group rounded-2xl overflow-hidden gold-border cursor-pointer aspect-square bg-obsidian" onclick="openLightbox('galeria-4.jpg', 'gal4_cap')">
+                            <img src="galeria-4.jpg" alt="Community Events" onerror="this.onerror=null; this.src='https://placehold.co/500x500/131720/e8cc6b?text=Galeria+Noli';" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 9. KONTAKT -->
+        <section id="kontakt" class="py-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start reveal">
+                    <div class="lg:col-span-5 space-y-6">
+                        <span class="text-gold text-xs font-semibold uppercase tracking-[0.25em]" data-i18n="cnt_eyebrow">Bashkëpunime, Intervista &amp; Reklama</span>
+                        <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold" data-i18n="cnt_title">Kontakt</h2>
+                        <p class="text-gray-400 leading-relaxed" data-i18n="cnt_intro">
+                            Për ftesa në emisione, intervista ekskluzive, bashkëpunime kulturore apo reklama në NOLI TV, jeni të mirëpritur të kontaktoni direkt.
+                        </p>
+
+                        <div class="space-y-4 pt-2">
+                            <a href="tel:+18609223105" class="flex items-center gap-4 bg-slatecard rounded-2xl p-5 gold-border gold-border-hover transition-all">
+                                <div class="w-12 h-12 rounded-full bg-gold/15 flex items-center justify-center text-gold text-xl">📞</div>
+                                <div>
+                                    <p class="text-xs text-gray-400 uppercase tracking-wider" data-i18n="cnt_phone_lbl">Telefon Direkt</p>
+                                    <p class="text-lg font-semibold text-offwhite">+(860) 922-3105</p>
+                                </div>
+                            </a>
+
+                            <!-- Update contact@nolitv.us here when Noli sends his final email -->
+                            <a href="mailto:contact@nolitv.us" class="flex items-center gap-4 bg-slatecard rounded-2xl p-5 gold-border gold-border-hover transition-all">
+                                <div class="w-12 h-12 rounded-full bg-gold/15 flex items-center justify-center text-gold text-xl">✉️</div>
+                                <div>
+                                    <p class="text-xs text-gray-400 uppercase tracking-wider" data-i18n="cnt_email_lbl">Email Zyrtar</p>
+                                    <p class="text-lg font-semibold text-offwhite">contact@nolitv.us</p>
+                                </div>
+                            </a>
+
+                            <div class="flex items-center gap-4 bg-slatecard rounded-2xl p-5 gold-border">
+                                <div class="w-12 h-12 rounded-full bg-gold/15 flex items-center justify-center text-gold text-xl">📍</div>
+                                <div>
+                                    <p class="text-xs text-gray-400 uppercase tracking-wider" data-i18n="cnt_loc_lbl">Vendndodhja</p>
+                                    <p class="text-sm sm:text-base font-medium text-offwhite">Rocky Hill, Connecticut &amp; Bronx, New York, USA</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="lg:col-span-7">
+                        <form id="contact-form" class="bg-slatecard rounded-3xl p-8 sm:p-10 gold-border space-y-5">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="name" class="block text-xs uppercase tracking-wider text-gray-400 mb-2" data-i18n="frm_name_lbl">Emri dhe Mbiemri</label>
+                                    <input type="text" id="name" required data-i18n-placeholder="frm_name_ph" placeholder="Shkruani emrin tuaj" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-white/10 text-offwhite placeholder-gray-500 focus:outline-none focus:border-gold transition-colors">
+                                </div>
+                                <div>
+                                    <label for="email" class="block text-xs uppercase tracking-wider text-gray-400 mb-2" data-i18n="frm_email_lbl">Email</label>
+                                    <input type="email" id="email" required data-i18n-placeholder="frm_email_ph" placeholder="emri@email.com" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-white/10 text-offwhite placeholder-gray-500 focus:outline-none focus:border-gold transition-colors">
+                                </div>
+                            </div>
+                            <div>
+                                <label for="subject" class="block text-xs uppercase tracking-wider text-gray-400 mb-2" data-i18n="frm_subj_lbl">Subjekti / Lloji i bashkëpunimit</label>
+                                <input type="text" id="subject" required data-i18n-placeholder="frm_subj_ph" placeholder="Bashkëpunim / Intervistë / Reklamë" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-white/10 text-offwhite placeholder-gray-500 focus:outline-none focus:border-gold transition-colors">
+                            </div>
+                            <div>
+                                <label for="message" class="block text-xs uppercase tracking-wider text-gray-400 mb-2" data-i18n="frm_msg_lbl">Mesazhi</label>
+                                <textarea id="message" rows="5" required data-i18n-placeholder="frm_msg_ph" placeholder="Shkruani mesazhin tuaj këtu..." class="w-full px-4 py-3 rounded-xl bg-obsidian border border-white/10 text-offwhite placeholder-gray-500 focus:outline-none focus:border-gold transition-colors resize-none"></textarea>
+                            </div>
+                            <button type="submit" class="w-full sm:w-auto px-8 py-3.5 rounded-full bg-gold text-obsidian font-semibold text-sm uppercase tracking-wider hover:bg-goldlight transition-all shadow-lg shadow-gold/20" data-i18n="frm_btn">
+                                Dërgo Mesazhin
+                            </button>
+                            <div id="form-success" class="hidden mt-4 p-4 rounded-xl bg-gold/15 border border-gold/50 text-goldlight text-sm" data-i18n="frm_ok">
+                                Faleminderit! Mesazhi juaj u regjistrua me sukses. Do t’ju kontaktojmë së shpejti.
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="border-t border-gold/20 bg-obsidian py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+            <p class="text-sm text-gray-400" data-i18n="footer_copy">
+                © 2026 Nazim Salihu – Noli | Art, Media, Kulturë dhe Sukses Shqiptar.
+            </p>
+            <a href="#ballina" class="text-xs uppercase tracking-widest text-gold hover:text-goldlight transition-colors" data-i18n="footer_top">
+                Kthehu lart ↑
+            </a>
+        </div>
+    </footer>
+
+    <!-- LIGHTBOX MODAL -->
+    <div id="lightbox" class="fixed inset-0 z-[100] hidden bg-black/90 backdrop-blur-sm flex items-center justify-center p-4" onclick="closeLightbox()">
+        <div class="relative max-w-4xl w-full bg-slatecard rounded-2xl overflow-hidden gold-border p-3 sm:p-4" onclick="event.stopPropagation()">
+            <button onclick="closeLightbox()" aria-label="Close" class="absolute top-3 right-3 z-10 w-10 h-10 rounded-full bg-obsidian/80 text-gold border border-gold/40 flex items-center justify-center hover:bg-gold hover:text-obsidian transition-colors text-xl leading-none">×</button>
+            <img id="lightbox-img" src="" alt="" class="w-full max-h-[75vh] object-contain rounded-xl bg-obsidian">
+            <p id="lightbox-caption" class="text-center text-sm text-goldlight font-medium mt-3"></p>
+        </div>
+    </div>
+
+    <!-- COMPLETE BILINGUAL ENGINE (SQ / EN) & UI SCRIPTS -->
+    <script>
+        const translations = {
+            sq: {
+                nav_home: "Ballina", nav_bio: "Biografia", nav_tv: "Noli TV", nav_interviews: "Intervistat",
+                nav_art: "Arti & Kultura", nav_hollywood: "Hollywood", nav_panvatra: "Pan Vatra",
+                nav_gallery: "Galeria", nav_contact: "Kontakt",
+
+                hero_eyebrow: "Art, Media, Kulturë & Sukses Shqiptar",
+                hero_roles: "Gazetar | Moderator | Producent | Promovues i Kulturës Shqiptare",
+                hero_desc: "Mbi 40 vjet përvojë në art, media dhe krijimtari. Një rrugëtim i ndërtuar mes Kosovës dhe Amerikës, me misionin për të promovuar artistët, intelektualët, traditën dhe sukseset shqiptare në mbarë botën.",
+                hero_quote: "“Një jetë mes artit, medias dhe pasionit për suksesin shqiptar.”",
+                hero_cta_bio: "Zbulo Biografinë", hero_cta_contact: "Kontakto",
+
+                stat1_title: "Vite Përvojë", stat1_sub: "Mes artit, parukerisë & medias",
+                stat2_title: "Emisione Televizive", stat2_sub: "Intervista me personalitete shqiptare",
+                stat3_title: "Platforma TV", stat3_sub: "TV ALB 39 • Nimi TV 249",
+                stat4_title: "Karta Zyrtare Press", stat4_sub: "IAPP Press, USPA & Media SHBA",
+
+                bio_eyebrow: "Rrëfimi i plotë 40-vjeçar", bio_title: "Biografia",
+                bio_intro: "Rrëfimi i një rrugëtimi mbi 40-vjeçar, nga ëndrra e parë në Shkup deri te projektet mediatike dhe kulturore në Shtetet e Bashkuara të Amerikës.",
+                bio1_date: "Vitet ’70 • Shkup", bio1_title: "Një ëndërr që nisi në fëmijëri",
+                bio1_p1: "Rrugëtimi im artistik dhe profesional nisi që në vitet ’70, në Shkup, kur si fëmijë dhe më pas si nxënës, ëndërroja dy botë që më tërhiqnin veçanërisht: artin e flokëve dhe botën e mikrofonit e të televizionit.",
+                bio1_p2: "Edhe pse dëshira e familjes ishte që unë të ndiqja rrugën e mjekësisë, pasioni për artin dhe krijimtarinë nuk u shua asnjëherë. Kështu, fillova shkollimin në drejtimin e mjekësisë, ndërsa paralelisht kultivova interesimin për parukerinë, një profesion që me kalimin e viteve do të shndërrohej në një nga shtyllat kryesore të jetës sime profesionale.",
+                bio1_p3: "Gjatë kësaj periudhe pata mundësinë të bashkëpunoja me emra të njohur të fushës së parukerisë dhe të merrja pjesë në seminare profesionale në vende të ndryshme të Evropës.",
+
+                bio2_date: "1986 – 1999 • Garat Evropiane", bio2_title: "Sukseset e para në artin e parukerisë",
+                bio2_p1: "Pasioni, puna dhe përkushtimi më hapën dyert drejt garave profesionale evropiane. Gjatë viteve 1991–1993 mora pjesë në konkurse të ndryshme të parukerisë, ku në vitin 1992 arrita të fitoj vendin e dytë në një garë evropiane.",
+                bio2_p2: "Nga viti 1986 e deri në prag të luftës në Kosovë, zhvillova aktivitetin tim profesional në këtë fushë. Për rreth 18 vjet drejtova me sukses “Noli Salon”, duke krijuar një emër të njohur në industrinë e bukurisë dhe parukerisë. Megjithatë, brenda meje vazhdonte të jetonte një ëndërr tjetër: mikrofoni, kamera dhe bota e medias.",
+
+                bio3_date: "Kosovë • 1999", bio3_title: "Nga kamera e parë drejt botës së medias",
+                bio3_p1: "Dëshira për të dokumentuar, krijuar dhe komunikuar më shtyu të bleja kamerën time të parë Panasonic, me kaseta të vogla regjistrimi. Në një kohë të vështirë për Kosovën, nën okupimin serb, fillova të regjistroja momente, ngjarje dhe materiale të ndryshme.",
+                bio3_p2: "Lufta e vitit 1999 ndryshoi gjithçka. Bashkë me familjen u detyrova të nisja një kapitull të ri të jetës në Shtetet e Bashkuara të Amerikës.",
+
+                bio4_date: "Saint Paul, Minnesota • Connecticut", bio4_title: "Amerika – një fillim i ri dhe mundësi të reja",
+                bio4_p1: "Për tetë vjet jetova në Saint Paul, Minnesota, ku vazhdova punën si parukier dhe njëkohësisht ushtrova profesionin e përkthyesit në ndërtesën e Kapitolit të Shtetit të Minnesotës – State Capitol Building.",
+                bio4_p2: "Më pas u vendosa në Connecticut, pranë Nju Jorkut, ku fillova të realizoja gjithnjë e më shumë nga synimet e mia në fushën e biznesit dhe medias.",
+
+                bio5_date: "2012 • Rocky Hill, Connecticut", bio5_title: "Hyrja në botën televizive amerikane",
+                bio5_p1: "Në Rocky Hill, Connecticut, hapa biznesin tim pranë televizionit të njohur amerikan Channel 3 – Eyewitness News. Ky pozicion më krijoi mundësi të veçanta për të njohur nga afër industrinë televizive dhe për të ndërtuar marrëdhënie profesionale me gazetarë e producentë.",
+                bio5_p2: "Në vitin 2012 fillova angazhimin tim në televizion në përgatitjen dhe koordinimin e të ftuarve për studio. Më pas, për 18 muaj drejtova një radio online me emisionin “Me pjesëtarët e artit dhe sukseset e shqiptarëve në glob” dhe fillova transmetimet e drejtpërdrejta përmes Skype Broadcast, duke realizuar mbi 315 emisione televizive.",
+
+                edu_eyebrow: "Arsimi & Specializimi", edu_title: "Formimi arsimor",
+                edu_1: "Shkolla fillore – Shkup, Maqedoni.",
+                edu_2: "Shkolla e mesme e mjekësisë – Shkup, Maqedoni.",
+                edu_3: "Studime në Art University of Minnesota, SHBA.",
+                edu_4: "Specializim në Special Effects Make-Up Artist, Beverly Hills, California, 2012.",
+
+                vision_eyebrow: "Misioni", vision_title: "Vizioni im – të promovoj vlerat shqiptare pa kufij",
+                vision_p1: "Besoj se suksesi nuk matet vetëm me atë që arrijmë për veten tonë, por edhe me mundësinë që u japim të tjerëve për t'u dëgjuar, për t'u vlerësuar dhe për t'u njohur.",
+                vision_quote: "“Ëndrra ime për mikrofonin nuk u shua kurrë. Ajo u rrit, mori formë dhe u shndërrua në një mision mediatik e kulturor.”",
+
+                tv_eyebrow: "Platforma Televizive", tv_title: "NOLI TV – Zëri i Kulturës dhe Suksesit Shqiptar",
+                tv_p1: "NOLI TV lindi nga dëshira për të krijuar një hapësirë të dedikuar kulturës, artit, traditës dhe promovimit të shqiptarëve të suksesshëm në mbarë botën.",
+                tv_p2: "Së bashku me emisionet në Rocky Hill Community TV, NOLI TV sjell intervista ekskluzive, emisione, biseda kulturore dhe histori frymëzuese nga komuniteti ynë.",
+                tv_broadcast_lbl: "Transmetim Zyrtar", tv_ch_39: "KANALI 39", tv_ch_249: "KANALI 249",
+                tv_rhctv: "Gjithashtu në Rocky Hill Community TV • Connecticut, SHBA",
+
+                int_eyebrow: "Arkivi Mediatik", int_title: "Intervistat & Emisionet",
+                int_intro: "Nga 18 muaj radio online me emisionin “Me pjesëtarët e artit dhe sukseset e shqiptarëve në glob”, deri te transmetimet e drejtpërdrejta përmes Skype Broadcast.",
+                int_badge: "Emisione të Realizuara",
+                flt_all: "Të gjitha", flt_artists: "Artistë & Këngëtarë", flt_writers: "Shkrimtarë & Intelektualë",
+                flt_diaspora: "Liderë të Diasporës", flt_journalists: "Gazetarë",
+                ic1_tag: "Artistë • Noli TV", ic1_title: "Me pjesëtarët e artit në glob", ic1_desc: "Biseda me piktorë, këngëtarë dhe krijues shqiptarë që lënë gjurmë në skenat ndërkombëtare.",
+                ic2_tag: "Letërsi • Kulturë", ic2_title: "Shkrimtarë dhe Intelektualë", ic2_desc: "Promovimi i librit, gjuhës shqipe dhe mendimit intelektual me autorë e profesorë.",
+                ic3_tag: "Diaspora • SHBA", ic3_title: "Historitë e suksesit shqiptar", ic3_desc: "Rrëfime frymëzuese të profesionistëve dhe liderëve shqiptarë në Amerikë e Evropë.",
+                ic4_tag: "Media • Live", ic4_title: "Gazetarë dhe Zëra të Medias", ic4_desc: "Dialogje profesionale mbi gazetarinë, informimin dhe rolin e medias në komunitet.",
+
+                art_eyebrow: "Trashëgimia Artistike", art_title: "Arti dhe Kultura",
+                art_p1: "Rrugëtimi artistik i Nazim Salihut lidh Shkupin, Kosovën, Evropën dhe Shtetet e Bashkuara përmes kreativitetit dhe përkushtimit kulturor.",
+                art_li1: "Vendi i dytë në garë evropiane (1992) – gjatë garave profesionale 1991–1993.",
+                art_li2: "18 vjet “Noli Salon” (1986–1999) – emër i njohur në industrinë e bukurisë dhe parukerisë.",
+                art_li3: "Ura bashkëpunimi për promovimin e vlerave shqiptare në diasporë.",
+
+                hol_eyebrow: "Beverly Hills • 2012", hol_title: "Hollywood & Film",
+                hol_p1: "Pasioni për artin dhe kinematografinë e çoi drejt Beverly Hills dhe Hollywood-it, ku në vitin 2012 përfundoi studimet në drejtimin Special Effects Make-Up Artist.",
+                hol_p2: "Për disa vite punoi në produksione të ndryshme, përfshirë projekte të lidhura me TLC Reality Show, si dhe produksione të tjera kombëtare dhe ndërkombëtare.",
+                hol_badge: "Special Effects Make-Up Artist • Film & TV",
+
+                pv_date: "29 Janar 2024 • Bronx, New York", pv_title: "Këshilltar për Kulturë dhe Art në Pan Vatra",
+                pv_desc: "Me ftesë të presidentit të Pan Vatrës, z. Elmi Berisha, u emërua në detyrën e Këshilltarit për Kulturë dhe Art në Pan Vatra, Bronx, New York, për të krijuar ura bashkëpunimi me artistë, autorë dhe intelektualë shqiptarë.",
+
+                gal_eyebrow: "Dokumentim & Akreditime", gal_title: "Galeria & Press ID Cards",
+                gal_intro: "Fotografitë nga aktivitetet dhe 3 kartat zyrtare të shtypit. Klikoni mbi çdo imazh për ta zmadhuar.",
+                press_title: "Karta Zyrtare e Shtypit (Official Press IDs)",
+                press1_lbl: "Akreditim Zyrtar IAPP Press", press2_lbl: "Karta Zyrtare USPA Press", press3_lbl: "Rocky Hill TV / Media ID",
+                press1_cap: "Karta Zyrtare e Shtypit 1 – IAPP Press", press2_cap: "Karta Zyrtare e Shtypit 2 – USPA Press", press3_cap: "Karta Zyrtare e Shtypit 3 – Rocky Hill Community TV / Media ID",
+                zoom_btn: "Zmadho ↗", gal_sub: "Momentet & Aktivitetet",
+                gal1_cap: "Studio Televizive – Noli TV", gal2_cap: "Aktivitet Kulturor – Pan Vatra, New York",
+                gal3_cap: "Beverly Hills & Hollywood – Special Effects", gal4_cap: "Ngjarje me Komunitetin Shqiptar",
+
+                cnt_eyebrow: "Bashkëpunime, Intervista & Reklama", cnt_title: "Kontakt",
+                cnt_intro: "Për ftesa në emisione, intervista ekskluzive, bashkëpunime kulturore apo reklama në NOLI TV, jeni të mirëpritur të kontaktoni direkt.",
+                cnt_phone_lbl: "Telefon Direkt", cnt_email_lbl: "Email Zyrtar", cnt_loc_lbl: "Vendndodhja",
+                frm_name_lbl: "Emri dhe Mbiemri", frm_name_ph: "Shkruani emrin tuaj",
+                frm_email_lbl: "Email", frm_email_ph: "emri@email.com",
+                frm_subj_lbl: "Subjekti / Lloji i bashkëpunimit", frm_subj_ph: "Bashkëpunim / Intervistë / Reklamë",
+                frm_msg_lbl: "Mesazhi", frm_msg_ph: "Shkruani mesazhin tuaj këtu...",
+                frm_btn: "Dërgo Mesazhin",
+                frm_ok: "Faleminderit! Mesazhi juaj u regjistrua me sukses. Do t’ju kontaktojmë së shpejti.",
+
+                footer_copy: "© 2026 Nazim Salihu – Noli | Art, Media, Kulturë dhe Sukses Shqiptar.",
+                footer_top: "Kthehu lart ↑"
+            },
+            en: {
+                nav_home: "Home", nav_bio: "Biography", nav_tv: "Noli TV", nav_interviews: "Interviews",
+                nav_art: "Art & Culture", nav_hollywood: "Hollywood", nav_panvatra: "Pan Vatra",
+                nav_gallery: "Gallery", nav_contact: "Contact",
+
+                hero_eyebrow: "Art, Media, Culture & Albanian Success",
+                hero_roles: "Journalist | Host | Producer | Promoter of Albanian Culture",
+                hero_desc: "Over 40 years of experience in art, media, and creativity. A journey built between Kosovo and the United States with the mission of promoting Albanian artists, intellectuals, traditions, and global success.",
+                hero_quote: "“A life dedicated to art, media, and passion for Albanian success.”",
+                hero_cta_bio: "Explore Biography", hero_cta_contact: "Contact",
+
+                stat1_title: "Years of Experience", stat1_sub: "Across art, styling & media",
+                stat2_title: "TV Shows Produced", stat2_sub: "Interviews with global Albanians",
+                stat3_title: "TV Platforms", stat3_sub: "TV ALB 39 • Nimi TV 249",
+                stat4_title: "Official Press IDs", stat4_sub: "IAPP Press, USPA & US Media",
+
+                bio_eyebrow: "The Full 40-Year Story", bio_title: "Biography",
+                bio_intro: "The story of a 40+ year journey, from a childhood dream in Skopje to major media and cultural projects in the United States of America.",
+                bio1_date: "1970s • Skopje", bio1_title: "A dream that began in childhood",
+                bio1_p1: "My artistic and professional journey began in the 1970s in Skopje, where as a child and later a student, I dreamed of two worlds that fascinated me: the art of hairstyling and the world of the microphone and television.",
+                bio1_p2: "Although my family wished for me to pursue medicine, my passion for art and creativity never faded. I studied in medical high school while simultaneously developing my craft in hairstyling—a profession that became a cornerstone of my career.",
+                bio1_p3: "During this time, I collaborated with renowned names in the hairstyling industry and attended professional seminars across Europe.",
+
+                bio2_date: "1986 – 1999 • European Competitions", bio2_title: "Early triumphs in the art of hairstyling",
+                bio2_p1: "Passion, hard work, and dedication opened doors to European professional competitions. Between 1991 and 1993 I competed internationally, winning 2nd place in a prestigious European competition in 1992.",
+                bio2_p2: "From 1986 until the eve of the Kosovo war, I ran the successful “Noli Salon” for approximately 18 years, building a well-known name in the beauty industry. Yet inside me, another dream stayed alive: the microphone, camera, and world of media.",
+
+                bio3_date: "Kosovo • 1999", bio3_title: "From the first camera into the world of media",
+                bio3_p1: "My desire to document, create, and communicate led me to buy my first Panasonic camcorder with small recording tapes. During difficult times for Kosovo under Serbian occupation, I began documenting important moments and events.",
+                bio3_p2: "The 1999 war changed everything. Together with my family, I began a new chapter of life in the United States of America.",
+
+                bio4_date: "Saint Paul, Minnesota • Connecticut", bio4_title: "America – a new beginning and new opportunities",
+                bio4_p1: "For eight years I lived in Saint Paul, Minnesota, continuing my work as a hairstylist while also serving as a translator at the Minnesota State Capitol Building.",
+                bio4_p2: "Later I settled in Connecticut, near New York, where I steadily turned my ambitions in business and media into reality.",
+
+                bio5_date: "2012 • Rocky Hill, Connecticut", bio5_title: "Entering American television",
+                bio5_p1: "In Rocky Hill, Connecticut, I opened my business next to the renowned American television station Channel 3 – Eyewitness News. This proximity allowed me to learn the TV industry closely and build lasting relationships with journalists and producers.",
+                bio5_p2: "In 2012 I began working in television coordinating studio guests. Later, I hosted an online radio show for 18 months titled “With Members of Art and the Successes of Albanians Worldwide,” followed by live Skype Broadcast television shows totaling over 315 episodes.",
+
+                edu_eyebrow: "Education & Specialization", edu_title: "Educational Background",
+                edu_1: "Elementary School – Skopje, Macedonia.",
+                edu_2: "Medical High School – Skopje, Macedonia.",
+                edu_3: "Studies at the Art University of Minnesota, USA.",
+                edu_4: "Specialization in Special Effects Make-Up Artist, Beverly Hills, California, 2012.",
+
+                vision_eyebrow: "The Mission", vision_title: "My vision – promoting Albanian values without borders",
+                vision_p1: "Success is not measured only by what we achieve for ourselves, but also by the opportunity we give others to be heard, valued, and recognized.",
+                vision_quote: "“My dream for the microphone never faded. It grew, took shape, and became a lifelong media and cultural mission.”",
+
+                tv_eyebrow: "Television Platform", tv_title: "NOLI TV – The Voice of Albanian Culture & Success",
+                tv_p1: "NOLI TV was born from the desire to create a dedicated space for culture, art, tradition, and the promotion of successful Albanians worldwide.",
+                tv_p2: "Alongside broadcasts on Rocky Hill Community TV, NOLI TV brings exclusive interviews, cultural conversations, and inspiring stories from our global community.",
+                tv_broadcast_lbl: "Official Broadcast", tv_ch_39: "CHANNEL 39", tv_ch_249: "CHANNEL 249",
+                tv_rhctv: "Also broadcasting on Rocky Hill Community TV • Connecticut, USA",
+
+                int_eyebrow: "Media Archive", int_title: "Interviews & TV Shows",
+                int_intro: "From 18 months of online radio with “With Members of Art and the Successes of Albanians Worldwide” to live studio broadcasts via Skype Broadcast.",
+                int_badge: "Produced TV Episodes",
+                flt_all: "All", flt_artists: "Artists & Singers", flt_writers: "Writers & Intellectuals",
+                flt_diaspora: "Diaspora Leaders", flt_journalists: "Journalists",
+                ic1_tag: "Artists • Noli TV", ic1_title: "Members of Art Worldwide", ic1_desc: "In-depth conversations with Albanian painters, singers, and creators leaving a mark on global stages.",
+                ic2_tag: "Literature • Culture", ic2_title: "Writers and Intellectuals", ic2_desc: "Promoting books, the Albanian language, and intellectual thought with authors and professors.",
+                ic3_tag: "Diaspora • USA", ic3_title: "Albanian Success Stories", ic3_desc: "Inspiring journeys of Albanian professionals and community leaders in America and Europe.",
+                ic4_tag: "Media • Live", ic4_title: "Journalists and Media Voices", ic4_desc: "Professional dialogues on journalism, public communication, and community media.",
+
+                art_eyebrow: "Artistic Legacy", art_title: "Art & Culture",
+                art_p1: "Nazim Salihu’s artistic journey bridges Skopje, Kosovo, Europe, and the United States through creativity and cultural devotion.",
+                art_li1: "2nd place winner in a European competition (1992) during the 1991–1993 circuit.",
+                art_li2: "18 years leading “Noli Salon” (1986–1999) – a recognized name in beauty and hairstyling.",
+                art_li3: "Building bridges to promote Albanian heritage and creativity across the diaspora.",
+
+                hol_eyebrow: "Beverly Hills • 2012", hol_title: "Hollywood & Film",
+                hol_p1: "His passion for art and cinema led him to Beverly Hills and Hollywood, where in 2012 he completed specialized studies as a Special Effects Make-Up Artist.",
+                hol_p2: "For several years he contributed to national and international productions, including projects linked to TLC Reality Show.",
+                hol_badge: "Special Effects Make-Up Artist • Film & TV",
+
+                pv_date: "January 29, 2024 • Bronx, New York", pv_title: "Advisor for Culture and Art at Pan Vatra",
+                pv_desc: "By invitation of Pan Vatra President Mr. Elmi Berisha, he was appointed Advisor for Culture and Art in Bronx, New York, fostering collaboration among Albanian artists, authors, and intellectuals.",
+
+                gal_eyebrow: "Documentation & Credentials", gal_title: "Gallery & Press ID Cards",
+                gal_intro: "Moments from events, studio productions, and 3 official press credentials. Click any image to enlarge.",
+                press_title: "Official Press ID Cards",
+                press1_lbl: "IAPP Press Accreditation", press2_lbl: "USPA Official Press ID", press3_lbl: "Rocky Hill TV / Media ID",
+                press1_cap: "Official Press ID 1 – IAPP Press", press2_cap: "Official Press ID 2 – USPA Press", press3_cap: "Official Press ID 3 – Rocky Hill Community TV / Media ID",
+                zoom_btn: "Zoom ↗", gal_sub: "Moments & Events",
+                gal1_cap: "Television Studio – Noli TV", gal2_cap: "Cultural Event – Pan Vatra, New York",
+                gal3_cap: "Beverly Hills & Hollywood – Special Effects", gal4_cap: "Albanian Community Gatherings",
+
+                cnt_eyebrow: "Collaborations, Interviews & Ads", cnt_title: "Contact",
+                cnt_intro: "For show invitations, exclusive interviews, cultural collaborations, or advertising on NOLI TV, please reach out directly.",
+                cnt_phone_lbl: "Direct Phone", cnt_email_lbl: "Official Email", cnt_loc_lbl: "Location",
+                frm_name_lbl: "Full Name", frm_name_ph: "Enter your full name",
+                frm_email_lbl: "Email Address", frm_email_ph: "you@email.com",
+                frm_subj_lbl: "Subject / Collaboration Type", frm_subj_ph: "Collaboration / Interview / Advertising",
+                frm_msg_lbl: "Message", frm_msg_ph: "Write your message here...",
+                frm_btn: "Send Message",
+                frm_ok: "Thank you! Your message has been received. We will contact you soon.",
+
+                footer_copy: "© 2026 Nazim Salihu – Noli | Art, Media, Culture & Albanian Success.",
+                footer_top: "Back to top ↑"
+            }
+        };
+
+        let currentLang = localStorage.getItem('noli_lang') || 'sq';
+        let activeLightboxKey = null;
+
+        function setLanguage(lang) {
+            currentLang = lang === 'en' ? 'en' : 'sq';
+            localStorage.setItem('noli_lang', currentLang);
+            document.documentElement.lang = currentLang;
+
+            const dict = translations[currentLang];
+
+            // Translate all text elements
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (dict[key]) el.textContent = dict[key];
+            });
+
+            // Translate all input placeholders
+            document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+                const key = el.getAttribute('data-i18n-placeholder');
+                if (dict[key]) el.setAttribute('placeholder', dict[key]);
+            });
+
+            // Update active styling on [ SQ ] [ EN ] buttons
+            const btnSq = document.getElementById('btn-sq');
+            const btnEn = document.getElementById('btn-en');
+            if (currentLang === 'sq') {
+                btnSq.className = 'px-3 py-1 rounded-full text-xs font-bold tracking-wider transition-all duration-200 bg-gold text-obsidian';
+                btnEn.className = 'px-3 py-1 rounded-full text-xs font-bold tracking-wider transition-all duration-200 text-gray-200 hover:text-gold';
+            } else {
+                btnEn.className = 'px-3 py-1 rounded-full text-xs font-bold tracking-wider transition-all duration-200 bg-gold text-obsidian';
+                btnSq.className = 'px-3 py-1 rounded-full text-xs font-bold tracking-wider transition-all duration-200 text-gray-200 hover:text-gold';
+            }
+
+            // Update lightbox caption if currently open
+            if (activeLightboxKey && dict[activeLightboxKey]) {
+                document.getElementById('lightbox-caption').textContent = dict[activeLightboxKey];
+            }
+        }
+
+        // Mobile Hamburger Toggle
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const iconOpen = document.getElementById('icon-open');
+        const iconClose = document.getElementById('icon-close');
+
+        menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            iconOpen.classList.toggle('hidden');
+            iconClose.classList.toggle('hidden');
+        });
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                iconOpen.classList.remove('hidden');
+                iconClose.classList.add('hidden');
+            });
+        });
+
+        // Scroll Reveal Observer
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+        // Interview Category Filters
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const interviewCards = document.querySelectorAll('.interview-card');
+        filterButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const filter = btn.getAttribute('data-filter');
+                filterButtons.forEach(b => {
+                    b.classList.remove('bg-gold', 'text-obsidian');
+                    b.classList.add('bg-slatecard', 'text-gray-300', 'gold-border');
+                });
+                btn.classList.remove('bg-slatecard', 'text-gray-300', 'gold-border');
+                btn.classList.add('bg-gold', 'text-obsidian');
+
+                interviewCards.forEach(card => {
+                    card.style.display = (filter === 'all' || card.getAttribute('data-category') === filter) ? 'block' : 'none';
+                });
+            });
+        });
+
+        // Lightbox Modal
+        function openLightbox(src, captionKey) {
+            activeLightboxKey = captionKey;
+            const captionText = translations[currentLang][captionKey] || captionKey;
+            const img = document.getElementById('lightbox-img');
+            img.src = src;
+            img.onerror = function () {
+                this.onerror = null;
+                this.src = 'https://placehold.co/960x600/131720/d4af37?text=' + encodeURIComponent(captionText);
+            };
+            document.getElementById('lightbox-caption').textContent = captionText;
+            document.getElementById('lightbox').classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+        function closeLightbox() {
+            activeLightboxKey = null;
+            document.getElementById('lightbox').classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+        document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeLightbox(); });
+
+        // Contact Form Handler
+        document.getElementById('contact-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            document.getElementById('form-success').classList.remove('hidden');
+            e.target.reset();
+        });
+
+        // Initialize Language on Load (default SQ)
+        setLanguage(currentLang);
+    </script>
+</body>
+</html>
